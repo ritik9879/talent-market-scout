@@ -468,7 +468,13 @@ talent-market-scout/
 ├── .gitignore
 │
 ├── docs/
-│   └── WRITEUP.md
+│   ├── WRITEUP.md
+│   └── screenshots/
+│       ├── 01_home.png
+│       ├── 02_clarification.png
+│       ├── 03_market_brief.png
+│       ├── 04_insights.png
+│       └── 05_evidence.png
 │
 ├── scripts/
 │   └── run_samples.py
@@ -748,7 +754,31 @@ The completed application includes a working agent workflow,
 two real sample executions, automated tests, structured reports,
 technical documentation, and a deployed web interface.
 
-## 23. Author
+## 23. Application Screenshots
+
+Screenshots captured from the deployed Streamlit application. The clarification screenshot demonstrates the human-in-the-loop pause; the market brief screenshots show a separate Data Analyst run.
+
+### 1. Application Home Page
+
+![Application Home Page](docs/screenshots/01_home.png)
+
+### 2. Human-in-the-Loop Clarification
+
+![Human-in-the-Loop Clarification](docs/screenshots/02_clarification.png)
+
+### 3. Generated Talent Market Brief
+
+![Generated Talent Market Brief](docs/screenshots/03_market_brief.png)
+
+### 4. Insights and Recommendations
+
+![Insights and Recommendations](docs/screenshots/04_insights.png)
+
+### 5. Evidence and JSON Export
+
+![Evidence and JSON Export](docs/screenshots/05_evidence.png)
+
+## 24. Author
 
 **Ritik Raj**
 
