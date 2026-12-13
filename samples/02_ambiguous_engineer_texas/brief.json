@@ -1,0 +1,255 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "generated_at": "2026-12-13T10:52:58+00:00",
+  "summary": "The market for software engineers in Texas shows active hiring across 24 employers with 39 analysed postings over the last 30 days. Compensation transparency is moderate at 41% disclosure, with an annual median salary of $165,100. Hiring demand emphasizes modern technical competencies, led by Generative AI, DevOps, Machine Learning, and Python.",
+  "insights": [
+    {
+      "text": "Hiring demand spans 39 analysed postings across 24 distinct employers throughout Texas within the 30-day window.",
+      "dimension": "demand",
+      "confidence": "High",
+      "n_postings": 39
+    },
+    {
+      "text": "Compensation disclosure stands at 41% across 16 postings, showing a median annual salary of $165,100 with a 25th percentile of $145,775 and a 75th percentile of $170,488.",
+      "dimension": "compensation",
+      "confidence": "Medium",
+      "n_postings": 16
+    },
+    {
+      "text": "Generative AI is the most requested skill, appearing in 6 postings (15.4% share), followed by DevOps, Machine Learning, and Python at 5 postings each (12.8% share).",
+      "dimension": "skills",
+      "confidence": "Low",
+      "n_postings": 6
+    },
+    {
+      "text": "Hiring activity is spread across tech and consulting firms, led by Deloitte with 5 postings, followed by DataAnnotation and Pinnacle Technical Resources with 4 postings each.",
+      "dimension": "employers",
+      "confidence": "High",
+      "n_postings": 39
+    },
+    {
+      "text": "Job postings are exceptionally fresh, with 100% (share of 1.0) posted in the last 14 days and a median age of 0.5 days.",
+      "dimension": "recency",
+      "confidence": "High",
+      "n_postings": 39
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "low": 145775.0,
+      "high": 170488.0,
+      "currency": "USD",
+      "period": "annual"
+    },
+    "top_skills": [
+      "Generative AI",
+      "DevOps",
+      "Machine Learning",
+      "Python",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Multiple major tech and enterprise employers are actively competing for AI and cloud-skilled software talent across very freshly posted roles."
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What type of engineer are you looking to hire (e.g., Software, Mechanical, Civil, Electrical, or Chemical)?",
+        "answer": "Software engineer"
+      },
+      {
+        "question": "Are you targeting a specific city or metro area in Texas (e.g., Austin, Houston, Dallas-Fort Worth), or the entire state?",
+        "answer": "Whole state of Texas"
+      }
+    ],
+    "postings_fetched": 110,
+    "postings_analysed": 39,
+    "retries_used": 0,
+    "search_plan": {
+      "country": "us",
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Software Development Engineer"
+      ],
+      "location": "Texas",
+      "max_days_old": 30,
+      "target_postings": 150,
+      "rationale": "Targeting software engineering and development roles across the state of Texas within the last 30 days."
+    },
+    "assumptions": [
+      "Searching for software engineer roles across the entire state of Texas.",
+      "All seniority levels, specializations (e.g. frontend, backend, full stack), and work arrangements are acceptable.",
+      "Hiring outlook is inferred from demand-side signals only; no candidate-supply data was used."
+    ],
+    "warnings": []
+  },
+  "evidence": {
+    "n_fetched": 110,
+    "n_relevant": 39,
+    "n_analysed": 39,
+    "n_employers": 24,
+    "window_days": 30,
+    "median_age_days": 0.5,
+    "share_last_14d": 1.0,
+    "top_employers": [
+      {
+        "name": "Deloitte",
+        "n_postings": 5
+      },
+      {
+        "name": "DataAnnotation",
+        "n_postings": 4
+      },
+      {
+        "name": "Pinnacle Technical Resources",
+        "n_postings": 4
+      },
+      {
+        "name": "Apple",
+        "n_postings": 3
+      },
+      {
+        "name": "Amazon",
+        "n_postings": 2
+      },
+      {
+        "name": "Dell, Inc.",
+        "n_postings": 2
+      },
+      {
+        "name": "JPMorganChase",
+        "n_postings": 2
+      },
+      {
+        "name": "AST SpaceMobile",
+        "n_postings": 1
+      },
+      {
+        "name": "Blue Origin",
+        "n_postings": 1
+      },
+      {
+        "name": "Cloudera",
+        "n_postings": 1
+      }
+    ],
+    "salary": {
+      "currency": "USD",
+      "period": "annual",
+      "n_disclosed": 16,
+      "disclosure_share": 0.41,
+      "median": 165100.0,
+      "p25": 145775.0,
+      "p75": 170488.0,
+      "n_converted": 0,
+      "n_excluded": 0
+    },
+    "top_skills": [
+      {
+        "skill": "Generative AI",
+        "n_postings": 6,
+        "share": 0.154
+      },
+      {
+        "skill": "DevOps",
+        "n_postings": 5,
+        "share": 0.128
+      },
+      {
+        "skill": "Machine Learning",
+        "n_postings": 5,
+        "share": 0.128
+      },
+      {
+        "skill": "Python",
+        "n_postings": 5,
+        "share": 0.128
+      },
+      {
+        "skill": "AWS",
+        "n_postings": 3,
+        "share": 0.077
+      },
+      {
+        "skill": "Agile",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "APIs",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "Automation",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "Distributed Systems",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "Java",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "Large Language Models",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "NET",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "Oracle Fusion Incentive Compensation",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "React",
+        "n_postings": 2,
+        "share": 0.051
+      },
+      {
+        "skill": "4G",
+        "n_postings": 1,
+        "share": 0.026
+      },
+      {
+        "skill": "5G",
+        "n_postings": 1,
+        "share": 0.026
+      },
+      {
+        "skill": "Ab Initio",
+        "n_postings": 1,
+        "share": 0.026
+      },
+      {
+        "skill": "AI",
+        "n_postings": 1,
+        "share": 0.026
+      },
+      {
+        "skill": "AI Agents",
+        "n_postings": 1,
+        "share": 0.026
+      },
+      {
+        "skill": "Angular",
+        "n_postings": 1,
+        "share": 0.026
+      }
+    ]
+  }
+}

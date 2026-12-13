@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What type of engineer are you looking to hire (e.g., Software, Mechanical, Civil, Electrical, or Chemical)?",
+    "answer": "Software engineer"
+  },
+  {
+    "question": "Are you targeting a specific city or metro area in Texas (e.g., Austin, Houston, Dallas-Fort Worth), or the entire state?",
+    "answer": "Whole state of Texas"
+  }
+]

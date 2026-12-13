@@ -1,0 +1,248 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-13T10:50:28+00:00",
+  "summary": "The Data Analyst market in Bangalore is active, with 60 relevant postings analysed across 50 unique employers over the last 30 days. Demand is highly recent, with 95% of roles listed in the past 14 days, led by core skills like Analytics and Business Intelligence. Compensation disclosure remains very limited, with only 2 postings providing salary figures.",
+  "insights": [
+    {
+      "text": "Hiring demand is distributed across 50 employers representing 60 analysed roles in the 30-day window.",
+      "dimension": "demand",
+      "confidence": "High",
+      "n_postings": 60
+    },
+    {
+      "text": "Compensation transparency is very low, with only 2 postings (a disclosure share of 0.033) reporting an annual median salary of 1700000.0 INR.",
+      "dimension": "compensation",
+      "confidence": "Low",
+      "n_postings": 2
+    },
+    {
+      "text": "Analytics is tied as the most sought-after skill, featured in 9 postings (share of 0.15).",
+      "dimension": "skills",
+      "confidence": "Low",
+      "n_postings": 9
+    },
+    {
+      "text": "Business Intelligence is equally in demand, appearing in 9 postings (share of 0.15).",
+      "dimension": "skills",
+      "confidence": "Low",
+      "n_postings": 9
+    },
+    {
+      "text": "Posting activity is highly recent, with a median age of 6.7 days and a 0.95 share of postings published within the last 14 days.",
+      "dimension": "recency",
+      "confidence": "High",
+      "n_postings": 60
+    },
+    {
+      "text": "Hiring is fragmented with low employer concentration; top employers ABB and TE Connectivity account for only 3 postings each.",
+      "dimension": "employers",
+      "confidence": "High",
+      "n_postings": 60
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "top_skills": [
+      "Analytics",
+      "Business Intelligence",
+      "SQL",
+      "Accounting",
+      "Reporting"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Demand is distributed across 50 distinct employers with 0.95 of postings emerging in the last 14 days, indicating active competition for core analytics capabilities."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "postings_fetched": 170,
+    "postings_analysed": 60,
+    "retries_used": 0,
+    "search_plan": {
+      "country": "in",
+      "title_variants": [
+        "Data Analyst",
+        "Business Intelligence Analyst",
+        "BI Analyst",
+        "Reporting Analyst"
+      ],
+      "location": "Bangalore",
+      "max_days_old": 30,
+      "target_postings": 150,
+      "rationale": "Targets core Data Analyst positions and closely related business intelligence titles in Bangalore, India."
+    },
+    "assumptions": [
+      "Targeting Data Analyst roles in Bangalore (Bengaluru), India.",
+      "Open to all seniority levels and work arrangements (on-site, hybrid, or remote).",
+      "Hiring outlook is inferred from demand-side signals only; no candidate-supply data was used."
+    ],
+    "warnings": []
+  },
+  "evidence": {
+    "n_fetched": 170,
+    "n_relevant": 60,
+    "n_analysed": 60,
+    "n_employers": 50,
+    "window_days": 30,
+    "median_age_days": 6.7,
+    "share_last_14d": 0.95,
+    "top_employers": [
+      {
+        "name": "ABB",
+        "n_postings": 3
+      },
+      {
+        "name": "TE Connectivity",
+        "n_postings": 3
+      },
+      {
+        "name": "Amazon",
+        "n_postings": 2
+      },
+      {
+        "name": "BlackRock",
+        "n_postings": 2
+      },
+      {
+        "name": "Eurofins GSC IT DC",
+        "n_postings": 2
+      },
+      {
+        "name": "Finastra Technology",
+        "n_postings": 2
+      },
+      {
+        "name": "JPMorganChase",
+        "n_postings": 2
+      },
+      {
+        "name": "Johnson & Johnson",
+        "n_postings": 2
+      },
+      {
+        "name": "7-Eleven Global Solution Center \u2013 India",
+        "n_postings": 1
+      },
+      {
+        "name": "ADCI - Karnataka",
+        "n_postings": 1
+      }
+    ],
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "n_disclosed": 2,
+      "disclosure_share": 0.033,
+      "median": 1700000.0,
+      "p25": null,
+      "p75": null,
+      "n_converted": 0,
+      "n_excluded": 0
+    },
+    "top_skills": [
+      {
+        "skill": "Analytics",
+        "n_postings": 9,
+        "share": 0.15
+      },
+      {
+        "skill": "Business Intelligence",
+        "n_postings": 9,
+        "share": 0.15
+      },
+      {
+        "skill": "Accounting",
+        "n_postings": 5,
+        "share": 0.083
+      },
+      {
+        "skill": "SQL",
+        "n_postings": 5,
+        "share": 0.083
+      },
+      {
+        "skill": "Reporting",
+        "n_postings": 4,
+        "share": 0.067
+      },
+      {
+        "skill": "ETL",
+        "n_postings": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "Python",
+        "n_postings": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "Accounts Payable",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Automation",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Cloud Platforms",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Cybersecurity",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Dashboard Development",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Data Analytics",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Data Modeling",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Data Quality",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Data Visualization",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Emissions Reporting",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "Front-End Development",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "GHG Reporting",
+        "n_postings": 2,
+        "share": 0.033
+      },
+      {
+        "skill": "GRC",
+        "n_postings": 2,
+        "share": 0.033
+      }
+    ]
+  }
+}
